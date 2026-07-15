@@ -1,0 +1,20 @@
+header{
+    height: 100px;    
+    border: 2px solid;
+    margin: auto;
+    background-color: orange;
+}
+
+main{
+    height: 400px;    
+    border: 2px solid;
+    margin: auto;
+    background-color: lightgreen;
+}
+
+footer{
+    height: 100px;    
+    border: 2px solid;
+    margin: auto;
+    background-color: black;
+}
