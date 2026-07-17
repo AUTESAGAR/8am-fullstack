@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            height: 150px;
+            border: 2px solid red;
+            opacity: 0.5;
+            padding: 10px;
+        }
+        img:hover{
+            height: 150px;
+            border: 2px solid red;
+            opacity: 100%;
+        }
+    </style>
+</head>
+<body>
+    <img src="./static/books/html.webp" alt="poster">    
+    <script>
+        document.querySelector("img").addEventListener("mouseenter",function(){
+            this.src="./static/books/sql.jpeg";
+        })
+    </script>
+</body>
+</html>
